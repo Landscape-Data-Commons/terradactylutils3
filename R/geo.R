@@ -254,7 +254,7 @@ geofiles <- function(path_foringest,
                                                                               "FH_PerenForbGraminoidCover",
                                                                               "FH_ShrubCover",
                                                                               "FH_SubShrubCover",
-                                                                              "FH_SucculentCover"
+                                                                              "FH_SucculentCover",
                                                                               "FH_SagebrushCover",
                                                                               "FH_NonSagebrushShrubCover",
                                                                               "FH_TreeCover",
