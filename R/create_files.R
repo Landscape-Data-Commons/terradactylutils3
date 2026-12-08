@@ -1292,8 +1292,7 @@ create_tables <- function(dsn = NULL,
 #' @export
 create_soil_horizons_nri <- function(dsn, gathered_data, dataHeader, path_schema){
 
-  soilh <- sf::st_read(dsn = dsn, layer= "AIM_TerrestrialLMF__F_SOILHORIZON")
-
+  read_csv(paste0(path_original_files, "/SOILHORIZON.csv"))
   SH <- soilh
   #drop duplicates
   dropcols_hf <- SH  %>% dplyr::select_if(!(names(.) %in% c("rid", "DateModified", "SpeciesList")))
